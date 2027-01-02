@@ -1,0 +1,8 @@
+{
+ "version": "0.7.14",
+ "file": "curupira-dev-0.7.14.apk",
+ "size": 90689970,
+ "sha256": "0bee40053a68a3cf4eb4fb84b137e1261e565702962502a9de638c3aff318384",
+ "notes_pt": "A dica não trava mais a tela: os bonecos seguem se mexendo enquanto o jogo procura a saída.",
+ "notes_en": "Hints no longer freeze the screen: the characters keep moving while the game looks for a way out."
+}
